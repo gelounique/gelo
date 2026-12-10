@@ -662,3 +662,6 @@ figcaption{position:absolute;left:10px;bottom:10px;font-size:12px;font-weight:50
   #c6 .credits li{padding:5px 0}
   .mvfoot{margin-top:10px}
 }
+/* Vereinheitlichung 10.12.2026: keine Unterstriche, Schrift überall Instrument Sans */
+.rail a{text-decoration:none}
+.lb-x{font-family:inherit}
